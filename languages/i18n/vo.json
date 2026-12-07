@@ -19,7 +19,8 @@
 			"Smeira",
 			"Vlad5250",
 			"לערי ריינהארט",
-			"아라"
+			"아라",
+			"Nintendofan885"
 		]
 	},
 	"pagecategories": "{{PLURAL:$1|Klad|Klads}}",
@@ -606,8 +607,8 @@
 	"semiprotectedpagewarning": "'''Noet:''' Pad at pejelon, sodas te gebans okis it edientifüköls kanons redakön oni.\nNün lätik se jurnal pepladon dono pro nunam:",
 	"cascadeprotectedwarning": "'''Nuned:''' Pad at pejelon, sodas te gebans ko [[Special:ListGroupRights|gitäts patik]] kanons votükön oni, bi eklülädon pakeninükön in {{PLURAL:$1|pad sököl|pads sököl }} ko jel onas e tuigotas:",
 	"titleprotectedwarning": "'''NUNED: Pad at pejelon, dat te gebans labü [[Special:ListGroupRights|gitäts patik]] kanons jafön oni.'''\nNün lätik se jurnal pepladon dono pro nunam:",
-	"templatesused": "{{PLURAL:$1|Samafomot|Samafomots}} su pad at {{PLURAL:$1|pegeböl|pegeböls}}:",
-	"templatesusedpreview": "{{PLURAL:$1|Samafomot|Samafomots}} in büologed at {{PLURAL:$1|pageböl|pageböls}}:",
+	"templatesused": "{{PLURAL:$1|Pad|Pads}} su pad at {{PLURAL:$1|pevüpladöl|pevüpladöls}}:",
+	"templatesusedpreview": "{{PLURAL:$1|Pad|Pads}} {{PLURAL:$1|keli|kelis}} büojon at ninädon:",
 	"templatesusedsection": "{{PLURAL:$1|Samafomot|Samafomots}} in diläd at {{PLURAL:$1|pageböl|pageböls}}:",
 	"template-protected": "(pejelon)",
 	"template-semiprotected": "(dilo pejelon)",
@@ -1656,7 +1657,7 @@
 	"nolicense": "Nonik pelevälon",
 	"licenses-edit": "Votükön buükamis tefü dälazöts",
 	"license-nopreview": "(Büologed no gebidon)",
-	"upload_source_url": " (nüned fa ol pevälöl duton lü ladet leäktronik pötöfik ä notidik)",
+	"upload_source_url": "(nüned fa ol pevälöl duton lü ladet leäktronik pötöfik ä notidik)",
 	"upload_source_file": " (nüned fa ol pevälöl topon pö parat lönik ola)",
 	"listfiles-delete": "moükön",
 	"listfiles-summary": "Pad patik at leadön logön nünedis valik pelöpiokopiedöl.",

@@ -11,7 +11,8 @@
 			"TayfunEt.",
 			"Urhixidur",
 			"Zolgoyo",
-			"아라"
+			"아라",
+			"Nintendofan885"
 		]
 	},
 	"pagecategories": "{{PLURAL:$1|Saifeniñ kategoriyası|Saifeniñ kategoriyaları}}",
@@ -869,7 +870,7 @@
 	"license-header": "Litsenziyalama",
 	"nolicense": "Yoq",
 	"license-nopreview": "(Baqıp çıquv irişilmez)",
-	"upload_source_url": " (doğru, püblik tarzda kirmege musaadeli internet adres)",
+	"upload_source_url": "(doğru, püblik tarzda kirmege musaadeli internet adres)",
 	"upload_source_file": " (cihazıñızdan saylanğan faylıñız)",
 	"listfiles-delete": "yoq et",
 	"listfiles-summary": "Bu mahsus saife bütün yüklengen fayllarnı köstere.",
@@ -1213,7 +1214,7 @@
 	"sp-contributions-submit": "Qıdır",
 	"whatlinkshere": "Bu saifege bağlantılar",
 	"whatlinkshere-count": "$1 {{PLURAL:$1|dane}} kösterile.",
-	"whatlinkshere-title": "\"$1\" saifesine bağlantı bergen saifeler",
+	"whatlinkshere-title": "“$1” saifesine bağlantı bergen saifeler",
 	"whatlinkshere-page": "Saife:",
 	"linkshere": "'''$2''' saifesine bağlantı bergen saifeler:",
 	"nolinkshere": "'''$2''' saifesine bağlantı bergen saife yoq.",
