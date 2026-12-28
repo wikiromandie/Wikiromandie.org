@@ -127,6 +127,9 @@ $wgDiff3 = "/usr/bin/diff3";
 ## names, e.g. 'vector' or 'monobook':
 $wgDefaultSkin = "vector-2022";
 $wgVectorResponsive = true;
+$wgVectorNightMode['beta'] = true;
+$wgVectorNightMode['logged_out'] = true;
+$wgVectorNightMode['logged_in'] = true;
 
 # Enabled skins.
 # The following skins were automatically enabled:
