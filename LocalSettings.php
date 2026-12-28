@@ -297,6 +297,9 @@ wfLoadExtension('SemanticMediaWiki');
 wfLoadExtension('PageImages');
 $wgPageImagesOpenGraphFallbackImage = '/images/logos/wiki.svg';
 
+# PagedTiffHandler
+wfLoadExtension( 'PagedTiffHandler' );
+
 #==================================================================
 #= GROUPES
 
@@ -425,3 +428,4 @@ $wgGroupPermissions['admincontenu']['editportal'] = true;        // Modifier por
 $wgGroupPermissions['admincontenu']['protect'] = true;          // Activer sécurité page (protéger page)
 $wgGroupPermissions['admincontenu']['block'] = true;            // Bloquer utilisateur
 $wgGroupPermissions['admincontenu']['undelete'] = true;         // Restaurer version précédente
+
