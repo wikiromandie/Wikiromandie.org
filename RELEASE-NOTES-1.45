@@ -7,12 +7,81 @@ PHP 8.4 workboard: https://phabricator.wikimedia.org/tag/php_8.4_support/
 PHP 8.5 workboard: https://phabricator.wikimedia.org/tag/php_8.5_support/
 PHP 8.6 workboard: https://phabricator.wikimedia.org/tag/php_8.6_support/
 
-== MediaWiki 1.45.9 ==
+== MediaWiki 1.45.10 ==
 
 This is a maintenance release of the MediaWiki 1.45 branch.
 
+=== Changes since 1.45.9 ===
+* Localisation updates.
+* (T449580) Upgrading guzzlehttp/guzzle (7.18.0 => 7.19.1).
+* (T192727) Invalidate emailed temporary passwords on email address change.
+* (T441567) SpecialConfirmEmail: Show success message if email is already
+  confirmed.
+* (T411804) Fetch user from primary DB when saving settings.
+* (T444898, T205703) SpecialConfirmEmail: Distinguish already confirmed from
+  newly confirmed.
+* (T192727) User: Don't invalidate bot passwords on email change.
+* Add message for exif-capturesoftware (GPano metadata).
+* Xml: Handle non-string attributes in Xml::elementClean.
+* Request: Skip ints in WebRequest::normalizeUnicode.
+* Upgrading wikimedia/utfnormal (4.0.0 => 4.1.0).
+* (T447218) ParserOutput: Skip invalid image names in collectMetadata().
+* (T449975) The default password hashing costs in $wgPasswordConfig have been
+  raised to match current recommendations: "pbkdf2" (the default
+  $wgPasswordDefault) now uses 220,000 rounds of PBKDF2-HMAC-SHA512 instead of
+  30,000, and "bcrypt" uses cost 12 instead of 9. Existing password hashes keep
+  working and are rehashed with the new settings when users next log in. Each
+  login now takes about seven times (PBKDF2) or eight times (bcrypt) as much
+  CPU time for hashing, around 0.1 seconds per login for PBKDF2 on current
+  hardware. Wikis that need the old values can set them in $wgPasswordConfig.
+* PHPVersionCheck: Make the upper bound of known-bad ranges inclusive.
+* Password: Compare parameters as strings in needsUpdate().
+* Password: Use the configured type name in Argon2Password::toString().
+
+== MediaWiki 1.45.9 ==
+
+This is a security and maintenance release of the MediaWiki 1.45 branch.
+
 === Changes since 1.45.8 ===
 * Localisation updates.
+* (T446667) Updated phpunit/phpunit from 9.6.34 to 9.6.39.
+* (T445253) Upgrading seld/jsonlint (1.10.2 => 1.12.1).
+* HookContainer: Improve callableToString() for Closures.
+* (T446581) Docker: Upgrade images to Composer v2.11.3.
+* (T446614) ResourceLoader: Update wikimedia/less.php to 5.5.2.
+* (T446412, T446406) Linker: Skip srcset when doubling the size overflows int.
+* (T446402) Api: Limit imageinfo's urlwidth/urlheight to $wgImageLimits.
+* (T446673) Sanitizer: Avoid hexdec() overflow notice on large hex entities.
+* (T448242) Upgrading guzzlehttp/guzzle (7.16.5 => 7.18.0).
+* (T448653) ResourceLoader: Update wikimedia/minify to 2.13.0.
+* (T442600, CVE-2026-151279) SECURITY: check animatetransform tag to prevent
+  XSS.
+* (T445053, CVE-2026-151288) SECURITY: Send OutputPage headers for hidden
+  redirects.
+* (T445533, CVE-2026-151292) SECURITY: Do not build the API pretty-print link
+  from the request URL.
+* (T445510, CVE-2026-151291) SECURITY: Enforce ASCII alnum + underscore for
+  site IDs in $wgConf.
+* (T445812, CVE-2026-151294) SECURITY: Add new user right for adding users to
+  groups.
+* (T442527, CVE-2026-151277) SECURITY: Check view permissions for BlockTarget
+  on Special:Block.
+* (T441034, CVE-2026-151274) SECURITY: Preprocessor: Set nesting depth limits
+  for tpls in tplargs.
+* (T435212, CVE-2026-151259) SECURITY: Check title-specific upload permission
+  for file redirects.
+* (T442575, CVE-2026-151278) SECURITY: Disallow raw action for other sensitive
+  redirect pages.
+* (T442575, CVE-2026-151278) SECURITY: Add tests for RawAction forbidden
+  &ctype=...
+* (T442797, CVE-2026-151280) SECURITY: DifferenceEngine: Don't reveal if author
+  is the same when it's hidden.
+* (T436399, CVE-2026-151261) SECURITY: EditResultBuilder: Check that reverted
+  edits belong to the same page.
+* (T445510, CVE-2026-151291) SECURITY: SiteConfiguration: Return early from
+  siteFromDB() for unknown wikis.
+* (T442575, T419768, CVE-2026-151278) SECURITY: Don't allow loading unprotected
+  CSS files either.
 
 == MediaWiki 1.45.8 ==
 

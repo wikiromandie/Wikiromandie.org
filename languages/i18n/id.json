@@ -117,7 +117,8 @@
 			"Ronnie",
 			"CalER08",
 			"Iripseudocorus",
-			"Rafka Aditia"
+			"Rafka Aditia",
+			"Exploraz"
 		]
 	},
 	"pagecategories": "{{PLURAL:$1|Kategori}}",
@@ -1819,7 +1820,7 @@
 	"filehist-user": "Pengguna",
 	"filehist-dimensions": "Dimensi",
 	"filehist-comment": "Komentar",
-	"filehist-missing": "Berkas tidak ditemukan",
+	"filehist-missing": "tidak ada berkas",
 	"imagelinks": "Penggunaan berkas",
 	"linkstoimage": "{{PLURAL:$1|Halaman|$1 halaman}} berikut menggunakan berkas ini:",
 	"linkstoimage-more": "Lebih dari $1 {{PLURAL:$1|halaman|halaman}} menggunakan berkas ini.\nDaftar berikut menampilkan {{PLURAL:$1|halaman dengan pranala langsung|$1 halaman dengan pranala langsung}} ke berkas ini.\nJuga tersedia [[Special:WhatLinksHere/$2|daftar lengkapnya]].",
@@ -3162,8 +3163,10 @@
 	"confirmemail_invalid": "Kode konfirmasi salah. Kode tersebut mungkin sudah kedaluwarsa.",
 	"confirmemail_invalid_format": "Kode konfirmasi tidak sah.\nPeriksa surel Anda, tautan konfirmasi mungkin dijegal oleh klien surel Anda.",
 	"confirmemail_needlogin": "Anda harus melakukan $1 untuk mengkonfirmasikan alamat surel Anda.",
-	"confirmemail_success": "Alamat surel Anda telah dikonfirmasi.\nSekarang Anda dapat [[Special:UserLogin|masuk log]] dan mulai menggunakan wiki.",
 	"confirmemail_loggedin": "Alamat surel Anda telah dikonfirmasi.",
+	"confirmemail_alreadydone": "Alamat surel Anda sudah dikonfirmasi menggunakan pranala ini.",
+	"confirmemail_other": "Alamat surel untuk pengguna <strong>$1</strong> kini telah dikonfirmasi.",
+	"confirmemail_alreadydone_other": "Alamat surel untuk pengguna <strong>$1</strong> sudah dikonfirmasi menggunakan pranala ini.",
 	"confirmemail_subject": "Konfirmasi alamat surel {{SITENAME}}",
 	"confirmemail_body": "Seseorang, mungkin Anda, dari alamat IP $1, telah mendaftarkan akun \"$2\" dengan alamat surel ini di {{SITENAME}}.\n\nUntuk mengonfirmasikan bahwa akun ini benar dimiliki oleh Anda sekaligus menyalakan fitur surel di {{SITENAME}}, ikuti pranala berikut pada peramban web Anda:\n\n$3\n\nJika Anda merasa *tidak pernah* mendaftar, jangan ikuti pranala di atas.\nKlik pranala ini untuk membatalkan konfirmasi alamat surel:\n\n$5\n\nKode konfirmasi ini akan kedaluwarsa pada $4.",
 	"confirmemail_body_changed": "Seseorang, mungkin Anda, dari alamat IP $1,\ntelah mengubah surel dari akun \"$2\" pada alamat ini di {{SITENAME}}.\n\nUntuk mengonfirmasi bahwa akun ini adalah benar milik Anda sekaligus menyalakan\nkembali fitur surel pada {{SITENAME}}, ikuti pranala berikut pada peramban Anda:\n\n$3\n\nJika akun ini *bukan* milik Anda, ikuti pranala berikut\nuntuk membatalkan konfirmasi alamat surel:\n\n$5\n\nKode konfirmasi ini akan kedaluwarsa pada $4.",
@@ -4082,7 +4085,6 @@
 	"passwordpolicies-policyflag-suggestchangeonlogin": "sarankan penggantian ketika masuk log",
 	"mycustomjsredirectprotected": "Anda tidak memiliki hak akses untuk menyunting halaman JavaScript karena merupakan halaman pengalihan dan tidak mengarah ke dalam halaman pengguna Anda.",
 	"deflate-invaliddeflate": "Isi yang disediakan tidak dikempiskan secara tepat",
-	"unprotected-js": "Karena alasan keamanan JavaScript tidak dapat dimuat dari halaman yang tidak dilindungi. Mohon hanya buat JavaScript di ruang nama MediaWiki: atau di subhalaman Pengguna",
 	"userlogout-submit": "Keluar log",
 	"userlogout-continue": "Apakah Anda ingin keluar log?",
 	"userlogout-temp": "Jika Anda menyunting di perangkat yang digunakan bersama seperti komputer perpustakaan atau sekolah, Anda dapat keluar dari sesi ini untuk mencegah orang lain menggunakan akun sementara ini.",
@@ -4181,6 +4183,5 @@
 	"benefit-3-description": "Preferensi yang memungkinkan Anda menyesuaikan pengalaman Anda.",
 	"temp-user-unable-to-acquire": "Tidak dapat memperoleh nama pengguna akun sementara. Silakan coba lagi.",
 	"table-of-contents-show-button-aria-label": "Tampilkan daftar isi",
-	"table-of-contents-hide-button-aria-label": "Sembunyikan daftar isi",
-	"mypage-disallowed-action": "Untuk alasan keamanan, tindakan \"$1\" tidak dapat digunakan pada halaman Special:MyPage."
+	"table-of-contents-hide-button-aria-label": "Sembunyikan daftar isi"
 }
