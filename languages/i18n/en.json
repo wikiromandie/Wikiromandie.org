@@ -1099,6 +1099,7 @@
 	"right-unwatchedpages": "View a list of unwatched pages",
 	"right-mergehistory": "Merge the history of pages",
 	"right-userrights": "Edit all user rights",
+	"right-userrights-limited": "Edit user groups as allowed by the site configuration",
 	"right-userrights-interwiki": "Edit user rights of users on other wikis",
 	"right-siteadmin": "Lock and unlock the database",
 	"right-override-export-depth": "Export pages including linked pages up to a depth of 5",
@@ -1188,6 +1189,7 @@
 	"action-unwatchedpages": "view the list of unwatched pages",
 	"action-mergehistory": "merge the history of this page",
 	"action-userrights": "edit all user rights",
+	"action-userrights-limited": "edit user groups as allowed by the site configuration",
 	"action-userrights-interwiki": "edit user rights of users on other wikis",
 	"action-siteadmin": "lock or unlock the database",
 	"action-sendemail": "send emails",
@@ -3064,8 +3066,10 @@
 	"confirmemail_invalid": "Invalid confirmation code.\nThe code may have expired.",
 	"confirmemail_invalid_format": "Invalid confirmation code.\nCheck your email, the confirmation link might have been truncated by your email client.",
 	"confirmemail_needlogin": "Please $1 to confirm your email address.",
-	"confirmemail_success": "Your email address has been confirmed.\nYou may now [[Special:UserLogin|log in]] and enjoy the wiki.",
 	"confirmemail_loggedin": "Your email address has now been confirmed.",
+	"confirmemail_alreadydone": "Your email address has already been confirmed using this link.",
+	"confirmemail_other": "Email address for user <strong>$1</strong> has now been confirmed.",
+	"confirmemail_alreadydone_other": "Email address for user <strong>$1</strong> has already been confirmed using this link.",
 	"confirmemail_subject": "{{SITENAME}} email address confirmation",
 	"confirmemail_body": "Someone, probably you, from IP address $1,\nhas registered an account \"$2\" with this email address on {{SITENAME}}.\n\nTo confirm that this account really does belong to you and activate\nemail features on {{SITENAME}}, open this link in your browser:\n\n$3\n\nIf you did *not* register the account, follow this link\nto cancel the email address confirmation:\n\n$5\n\nThis confirmation code will expire at $4.",
 	"confirmemail_body_changed": "Someone, probably you, from IP address $1,\nhas changed the email address of the account \"$2\" to this address on {{SITENAME}}.\n\nTo confirm that this account really does belong to you and reactivate\nemail features on {{SITENAME}}, open this link in your browser:\n\n$3\n\nIf the account does *not* belong to you, follow this link\nto cancel the email address confirmation:\n\n$5\n\nThis confirmation code will expire at $4.",
@@ -3993,7 +3997,7 @@
 	"passwordpolicies-policyflag-suggestchangeonlogin": "suggest change on login",
 	"mycustomjsredirectprotected": "You do not have permission to edit this JavaScript page because it is a redirect and it does not point inside your userspace.",
 	"deflate-invaliddeflate": "Content provided is not properly deflated",
-	"unprotected-js": "For security reasons JavaScript cannot be loaded from unprotected pages. Please only create javascript in the MediaWiki: namespace or as a User subpage",
+	"unprotected-js-css": "For security reasons, JavaScript and CSS cannot be loaded from unprotected pages. Please only create JavaScript and CSS pages in the MediaWiki: namespace or as a User subpage.",
 	"userlogout-submit": "Log out",
 	"userlogout-continue": "Do you want to log out?",
 	"userlogout-temp": "If you are editing on a shared device like a library or school computer, you can exit this session to prevent other people from using this temporary account.",
@@ -4094,5 +4098,5 @@
 	"temp-user-unable-to-acquire": "Unable to acquire a temporary account username. Please try again.",
 	"table-of-contents-show-button-aria-label": "Show the table of contents",
 	"table-of-contents-hide-button-aria-label": "Hide the table of contents",
-	"mypage-disallowed-action": "For security reasons, action \"$1\" cannot be used on the page Special:MyPage."
+	"special-disallowed-raw-action": "For security reasons, action \"raw\" cannot be used on this special page."
 }

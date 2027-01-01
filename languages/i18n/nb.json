@@ -3098,8 +3098,10 @@
 	"confirmemail_invalid": "Ugyldig bekreftelseskode. Koden kan ha utløpt.",
 	"confirmemail_invalid_format": "Ugyldig bekreftelseskode.\nSjekk e-posten din; bekreftelseslenka kan ha blitt forkortet av e-postklienten.",
 	"confirmemail_needlogin": "Du må $1 for å bekrefte e-postadressen din.",
-	"confirmemail_success": "E-postadressen din har blitt bekreftet. Du kan nå [[Special:UserLogin|logge inn]] og bruke wikien.",
 	"confirmemail_loggedin": "E-postadressen din er bekreftet.",
+	"confirmemail_alreadydone": "Din e-postadresse er allerede bekreftet med denne nøkkelen.",
+	"confirmemail_other": "E-postadressen til bruker <strong>$1</strong> er nå bekreftet.",
+	"confirmemail_alreadydone_other": "E-postadressen til bruker <strong>$1</strong> er allerede bekreftet ved hjelp av denne lenken.",
 	"confirmemail_subject": "Bekreftelsesmelding fra {{SITENAME}}",
 	"confirmemail_body": "Noen, antageligvis deg, har registrert kontoen «$2» på {{SITENAME}}, fra IP-adressen $1.\n\nFor å bekrefte at denne kontoen tilhører deg og for å aktivere e-posttjenester på {{SITENAME}}, åpne følgende lenke i nettleseren din:\n\n$3\n\nOm du *ikke* registrerte kontoen, følg denne lenken for å avbryte bekreftelse av e-postadresse:\n\n$5\n\nDenne bekreftelseskoden utgår $4.",
 	"confirmemail_body_changed": "Noen, antageligvis deg, fra IP-adresse $1,\nhar endret e-postadressen til kontoen «$2» til denne adressen på {{SITENAME}}.\n\nFor å bekrefte at denne kontoen virkelig er din og for å reaktivere e-postegenskaper på {{SITENAME}}, åpne denne lenken i nettleseren din:\n\n$3\n\nDersom denne kontoen *ikke* tilhører deg, følg denne lenken\nfor å avbryte e-postbekreftelsen:\n\n$5\n\nDenne bekreftelseskoden vil løpe ut $4.",
@@ -3971,7 +3973,6 @@
 	"passwordpolicies-policyflag-suggestchangeonlogin": "foreslå endring ved innlogging",
 	"mycustomjsredirectprotected": "Du har ikke tillatelse til å redigere denne JavaScript-siden fordi den er en omdirigering og ikke peker til en annen side i ditt brukernavnerom.",
 	"deflate-invaliddeflate": "Det gitte innholdet er ikke riktig komprimert",
-	"unprotected-js": "Av sikkerhetsårsaker kan ikke JavaScript lastes fra ubeskyttede sider. Bare skap JavaScript i MediaWiki-navnerommet eller som en brukerunderside",
 	"userlogout-submit": "Logg ut",
 	"userlogout-continue": "Ønsker du å logge ut?",
 	"userlogout-temp": "Hvis du redigerer fra en delt enhet, som for eksempel en biblioteks- eller skole-PC, kan du avslutte denne økten for å hindre andre fra å bruke denne midlertidige kontoen.",
@@ -4071,6 +4072,5 @@
 	"benefit-3-description": "Innstillinger som lar deg tilpasse brukeropplevelsen din.",
 	"temp-user-unable-to-acquire": "Kunne ikke hente brukernavn for midlertidig konto. Prøv gjerne på nytt.",
 	"table-of-contents-show-button-aria-label": "Vis innholdsfortegnelsen",
-	"table-of-contents-hide-button-aria-label": "Skjul innholdsfortegnelsen",
-	"mypage-disallowed-action": "Av sikkerhetshensyn kan ikke handlingen «$1» utføres på siden Spesial:MinSide."
+	"table-of-contents-hide-button-aria-label": "Skjul innholdsfortegnelsen"
 }

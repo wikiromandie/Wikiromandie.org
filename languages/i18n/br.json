@@ -30,7 +30,8 @@
 			"Y-M D",
 			"לערי ריינהארט",
 			"아라",
-			"Ar choler"
+			"Ar choler",
+			"Nintendofan885"
 		]
 	},
 	"pagecategories": "{{PLURAL:$1|Rummad|Rummadoù}}",
@@ -1678,7 +1679,7 @@
 	"nolicense": "Hini ebet diuzet",
 	"licenses-edit": "Aozañ dibarzhioù an aotre-implijout",
 	"license-nopreview": "(Dibosupl rakwelet)",
-	"upload_source_url": " (ar restr ho peus dibabet diwar un URL reizh hag a c'hall bezañ tizhet gant an holl)",
+	"upload_source_url": "(ar restr ho peus dibabet diwar un URL reizh hag a c'hall bezañ tizhet gant an holl)",
 	"upload_source_file": " (ar restr ho peus dibabet en hoc'h ardivink)",
 	"listfiles-delete": "diverkañ",
 	"listfiles-summary": "Diskouez a ra ar bajenn dibar-mañ an holl restroù bet pellgaset.",
@@ -3040,7 +3041,6 @@
 	"confirmemail_invalid": "Kod kadarnaat kamm. Marteze eo aet ar c'hod d'e dermen",
 	"confirmemail_invalid_format": "Kod kadarnaat direizh.\nGwiriit ho postel, marteze eo bet troc'het al liamm kadarnaat gant ho meziant postel.",
 	"confirmemail_needlogin": "Ret eo deoc'h $1 evit kadarnaat ho chomlec'h postel.",
-	"confirmemail_success": "Kadarnaet eo ho chomlec'h postel. A-benn bremañ e c'hallit [[Special:UserLogin|kevreañ]] hag ober ho mad eus ar wiki.",
 	"confirmemail_loggedin": "Kadarnaet eo ho chomlec'h bremañ",
 	"confirmemail_subject": "Kadarnadenn chomlec'h postel evit {{SITENAME}}",
 	"confirmemail_body": "Unan bennak, c'hwi moarvat, gant ar chomlec'h IP $1,\nen deus enrollet ur gont \"$2\" gant ar chomlec'h postel-mañ war lec'hienn {{SITENAME}}.\n\nA-benn kadarnaat eo deoc'h ar gont-se ha gweredekaat\nan arc'hwelioù postelerezh war {{SITENAME}}, digorit al liamm a-is en ho merdeer :\n\n$3\n\nMa n'eo *ket* bet enrollet ganeoc'h heuilhit al liamm-mañ\nevit nullañ kadarnaat ar chomlec'h postel :\n\n$5\n\nMont a raio ar c'hod-mañ d'e dermen d'ar $4.",
@@ -3912,7 +3912,6 @@
 	"passwordpolicies-policyflag-suggestchangeonlogin": "aliet eo kemmañ en ur gevreañ",
 	"mycustomjsredirectprotected": "N'oc'h ket aotreet da gemmañ ar bajenn JavaScript-mañ rak un adkas eo ha ne vuk ket war ho esaouenn implijer.",
 	"deflate-invaliddeflate": "Gwasket fall eo an endalc'had a zo bet pourchaset.",
-	"unprotected-js": "Evit abegoù surentez ne c'heller ket enkargañ JavaScript diwar pajennoù diwarez. Na grouit javascript nemet er MediaWiki : esaouenn envel pe evel un ispajenn Implijer.",
 	"userlogout-submit": "Digevreañ",
 	"userlogout-continue": "Digevreañ a fell deoc'h ober ?",
 	"userlogout-temp": "Mard emaoc’h o labourat gant un arvidink rannet evel un urzhiataer en ul levraoueg pe ur skol e c'hallit kuitaat an dalc'h-mañ evit mirout ouzh tud all da implijout ar gont berrbad-mañ.",

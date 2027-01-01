@@ -125,13 +125,17 @@ $wgDiff3 = "/usr/bin/diff3";
 
 ## Default skin: you can change the default skin. Use the internal symbolic
 ## names, e.g. 'vector' or 'monobook':
-$wgDefaultSkin = "vector";
+$wgDefaultSkin = "vector-2022";
+$wgVectorResponsive = true;
+$wgVectorNightMode['beta'] = true;
+$wgVectorNightMode['logged_out'] = true;
+$wgVectorNightMode['logged_in'] = true;
 
 # Enabled skins.
 # The following skins were automatically enabled:
-wfLoadSkin('MinervaNeue');
-wfLoadSkin('MonoBook');
-wfLoadSkin('Timeless');
+#wfLoadSkin('MinervaNeue');
+#wfLoadSkin('MonoBook');
+#wfLoadSkin('Timeless');
 wfLoadSkin('Vector');
 
 
@@ -296,6 +300,9 @@ wfLoadExtension('SemanticMediaWiki');
 wfLoadExtension('PageImages');
 $wgPageImagesOpenGraphFallbackImage = '/images/logos/wiki.svg';
 
+# PagedTiffHandler
+wfLoadExtension( 'PagedTiffHandler' );
+
 #==================================================================
 #= GROUPES
 
@@ -424,3 +431,4 @@ $wgGroupPermissions['admincontenu']['editportal'] = true;        // Modifier por
 $wgGroupPermissions['admincontenu']['protect'] = true;          // Activer sécurité page (protéger page)
 $wgGroupPermissions['admincontenu']['block'] = true;            // Bloquer utilisateur
 $wgGroupPermissions['admincontenu']['undelete'] = true;         // Restaurer version précédente
+

@@ -274,7 +274,7 @@
 	"exif-sensingmethod-5": "Farbraum sequentiell Sensor",
 	"exif-sensingmethod-7": "Trilinearer Sensor",
 	"exif-sensingmethod-8": "Farbraum linear sequentieller Sensor",
-	"exif-filesource-3": "Digitale Standbildkamera",
+	"exif-filesource-3": "Digitalkamera",
 	"exif-scenetype-1": "Normal",
 	"exif-customrendered-0": "Standard",
 	"exif-customrendered-1": "Benutzerdefiniert",
@@ -417,5 +417,6 @@
 	"exif-digitalsourcetype-virtualrecording": "Live-Aufzeichnung einer virtuellen Veranstaltung basierend auf generativer KI und/oder erfassten Elementen",
 	"exif-digitalsourcetype-composite": "Mischung oder Zusammensetzung mehrerer Elemente, von denen jedes generative KI sein kann oder nicht",
 	"exif-digitalsourcetype-compositecapture": "Mischung oder Zusammensetzung mehrerer Elemente, die alle das wirkliche Leben einfangen",
-	"exif-digitalsourcetype-compositesynthetic": "Mischung oder Zusammensetzung mehrerer Elemente, von denen mindestens eines generative KI ist"
+	"exif-digitalsourcetype-compositesynthetic": "Mischung oder Zusammensetzung mehrerer Elemente, von denen mindestens eines generative KI ist",
+	"exif-capturesoftware": "Zur Aufnahme von Panoramabildern verwendete Software"
 }

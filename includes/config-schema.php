@@ -227,7 +227,7 @@ return [
 			'Exiv2Command' => '/usr/bin/exiv2',
 			'Exiftool' => '/usr/bin/exiftool',
 			'SVGConverters' => [
-				'ImageMagick' => '$path/convert -background "#ffffff00" -thumbnail $widthx$height\\! $input PNG:$output',
+				'ImageMagick' => '$path/convert -background "#ffffff00" $input -thumbnail $widthx$height\\! PNG:$output',
 				'sodipodi' => '$path/sodipodi -z -w $width -f $input -e $output',
 				'inkscape' => '$path/inkscape -z -w $width -f $input -e $output',
 				'batik' => 'java -Djava.awt.headless=true -jar $path/batik-rasterizer.jar -w $width -d $output $input',
@@ -1039,12 +1039,12 @@ return [
 				],
 				'bcrypt' => [
 					'class' => 'MediaWiki\\Password\\BcryptPassword',
-					'cost' => 9,
+					'cost' => 12,
 				],
 				'pbkdf2' => [
 					'class' => 'MediaWiki\\Password\\Pbkdf2PasswordUsingOpenSSL',
 					'algo' => 'sha512',
-					'cost' => '30000',
+					'cost' => '220000',
 					'length' => '64',
 				],
 				'argon2' => [
@@ -1253,6 +1253,7 @@ return [
 					'changetags' => true,
 					'viewmywatchlist' => true,
 					'editmywatchlist' => true,
+					'userrights-limited' => true,
 				],
 				'autoconfirmed' => [
 					'autoconfirmed' => true,

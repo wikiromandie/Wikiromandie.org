@@ -68,7 +68,8 @@
 			"Александр Сигачёв",
 			"לערי ריינהארט",
 			"נדב ס",
-			"아라"
+			"아라",
+			"Nintendofan885"
 		]
 	},
 	"pagecategories": "{{PLURAL:$1|Kategorio|Kategorioj}}",
@@ -1655,7 +1656,7 @@
 	"nolicense": "Neniu elektita",
 	"licenses-edit": "Modifi opciojn de permesilo",
 	"license-nopreview": "(Antaŭvido ne montrebla)",
-	"upload_source_url": " (via elektita dosiero de valida, publike atingebla URL-o)",
+	"upload_source_url": "(via elektita dosiero de valida, publike atingebla URL-o)",
 	"upload_source_file": "(via elektita dosiero de via aparato)",
 	"listfiles-delete": "forigi",
 	"listfiles-summary": "Ĉi tiu speciala paĝo montras ĉiujn alŝutitajn dosierojn.\nKiam oni filtras ĝin laŭ uzanto, nur la aktuala versio de la dosiero estos montrita.",
@@ -1824,7 +1825,7 @@
 	"wantedtemplates": "Dezirataj ŝablonoj",
 	"mostlinked": "Plej ligitaj paĝoj",
 	"mostlinkedcategories": "Plej ligitaj kategorioj",
-	"mostlinkedtemplates": "Plej transkludataj paĝoj",
+	"mostlinkedtemplates": "Plej transkluzivigataj paĝoj",
 	"mostcategories": "Artikoloj kun la plej multaj kategorioj",
 	"mostimages": "Plej ligitaj bildoj",
 	"mostinterwikis": "Artikoloj kun la plej multaj interlingvaj ligiloj",
@@ -2950,7 +2951,6 @@
 	"confirmemail_invalid": "Nevalida konfirmkodo. La kodo eble ne plu validas.",
 	"confirmemail_invalid_format": "Nevalida konfirmkodo.\nKontrolu vian retpoŝton, la konfirma ligilo eble estis detranĉita fare de via retpoŝta kliento.",
 	"confirmemail_needlogin": "Vi devas $1 por konfirmi vian retpoŝtan adreson.",
-	"confirmemail_success": "Via retadreso estas konfirmita. Vi povas nun ensaluti kaj ĝui la vikion.",
 	"confirmemail_loggedin": "Via retadreso estas nun konfirmita.",
 	"confirmemail_subject": "Konfirmo de retadreso por {{SITENAME}}",
 	"confirmemail_body": "Iu, verŝajne vi, ĉe la IP-adreso $1,\nenregistrigis konton \"$2\" ĉe {{SITENAME}} kun ĉi retadreso ĉe {{SITENAME}}.\n\nKonfirmi ke ĉi tiu konto ja apartenas al vi kaj por malŝlosi\nretpoŝtajn kapablojn ĉe {{SITENAME}}, malfermu tiun ĉi ligon en via retumilo:\n\n$3\n\nSe vi ne enregistrigis la konton, sekvu ĉi tiu ligilo por\nnuligi la retpoŝtan konfirmadon.\n\n$5\n\n\nĈi tiu konfirmokodo eksvalidiĝos je $4.",
@@ -3748,7 +3748,6 @@
 	"passwordpolicies-policyflag-suggestchangeonlogin": "sugesti ŝanĝadon dum ensaluto",
 	"mycustomjsredirectprotected": "Vi ne havas permeson redakti ĉi tiun JavaScript-paĝon, ĉar ĝi estas alidirektilo, kies celo ne estas en via uzantospaco.",
 	"deflate-invaliddeflate": "Provizita enhavo ne estas ĝuste densigita",
-	"unprotected-js": "Pro sekurecaj kialoj, JavaScript ne povas esti ŝargata el neprotektataj paĝoj. Bonvolu nur krei JavaScript en la nomspaco MediaWiki: aŭ kiel subpaĝo de Uzanto.",
 	"userlogout-submit": "Elsaluti",
 	"userlogout-continue": "Ĉu vi volas elsaluti?",
 	"userlogout-temp": "Ĉu vi certas, ke vi volas elsaluti? Ne estos maniero reensaluti al via portempa konto.",

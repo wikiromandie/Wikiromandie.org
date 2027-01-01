@@ -79,6 +79,18 @@ class ApiQueryImageInfo extends ApiQueryBase {
 	public function execute() {
 		$params = $this->extractRequestParams();
 
+		// File metadata rarely changes. If a file is reuploaded with different
+		// dimensions, then downstream consumers of this API may display the image
+		// incorrectly until the cache expires. Note that generally, consumers of
+		// this API have their own cache as well, e.g.
+		// ForeignAPIRepo::apiMetadataExpiry defaults to 4 hours, and
+		// and $wgParserCacheExpireTime defaults to 24 hours, so the thumb URL and
+		// thumb dimensions are already cached longer than this either way.
+		//
+		// The value is chosen for parity with ViewAction/ActionEntryPoint::performAction
+		// where non-canonical/unpurged URLs default to 1 hour.
+		$this->getMain()->setCacheMaxAge( 3600 );
+
 		/** @var array<string,true> $prop */
 		$prop = array_fill_keys( $params['prop'], true );
 
@@ -145,6 +157,11 @@ class ApiQueryImageInfo extends ApiQueryBase {
 				$start = $title === $fromTitle ? $fromTimestamp : $params['start'];
 
 				if ( !isset( $images[$title] ) ) {
+					// Shorten CDN cache to 1min if a file doesn't exist, so that if a user
+					// accesses this API during an upload, or uploads it in response to seeing
+					// a missing thumbnail, they will shortly see it work.
+					$this->getMain()->setCacheMaxAge( 60 );
+
 					if ( isset( $prop['uploadwarning'] ) || isset( $prop['badfile'] ) ) {
 						// uploadwarning and badfile need info about non-existing files
 						$images[$title] = $this->repoGroup->getLocalRepo()->newFile( $title );
@@ -283,12 +300,12 @@ class ApiQueryImageInfo extends ApiQueryBase {
 	/**
 	 * From parameters, construct a 'scale' array
 	 * @param array $params Parameters passed to api.
-	 * @return array|null Key-val array of 'width' and 'height', or null
+	 * @return array{width?: int, height?: int}|null Key-val array of 'width' and 'height', or null
 	 */
 	public function getScale( $params ) {
-		if ( $params['urlwidth'] != -1 ) {
+		if ( $params['urlwidth'] > 0 ) {
 			return [ 'width' => $params['urlwidth'], 'height' => $params['urlheight'] ];
-		} elseif ( $params['urlheight'] != -1 ) {
+		} elseif ( $params['urlheight'] > 0 ) {
 			// Height is specified but width isn't
 			// Don't set $scale['width']; this signals mergeThumbParams() to fill it with the image's width
 			return [ 'height' => $params['urlheight'] ];
@@ -305,7 +322,7 @@ class ApiQueryImageInfo extends ApiQueryBase {
 	 * We do this later than getScale, since we need the image
 	 * to know which handler, since handlers can make their own parameters.
 	 * @param File $image Image that params are for.
-	 * @param array|null $thumbParams Thumbnail parameters from getScale
+	 * @param array{width?: int, height?: int}|null $thumbParams Thumbnail parameters from getScale
 	 * @param string $otherParams String of otherParams (iiurlparam).
 	 * @return array|null Array of parameters for transform.
 	 */
@@ -787,6 +804,14 @@ class ApiQueryImageInfo extends ApiQueryBase {
 
 	/** @inheritDoc */
 	public function getAllowedParams() {
+		$thumbnailSteps = $this->getConfig()->get( MainConfigNames::ThumbnailSteps );
+		if ( $thumbnailSteps ) {
+			$maxWidth = max( $thumbnailSteps );
+		} else {
+			$imageLimits = $this->getConfig()->get( MainConfigNames::ImageLimits );
+			$maxWidth = max( array_column( $imageLimits, 0 ) );
+		}
+
 		return [
 			'prop' => [
 				ParamValidator::PARAM_ISMULTI => true,
@@ -810,6 +835,8 @@ class ApiQueryImageInfo extends ApiQueryBase {
 			'urlwidth' => [
 				ParamValidator::PARAM_TYPE => 'integer',
 				ParamValidator::PARAM_DEFAULT => -1,
+				IntegerDef::PARAM_MIN => -1,
+				IntegerDef::PARAM_MAX => $maxWidth,
 				ApiBase::PARAM_HELP_MSG => [
 					'apihelp-query+imageinfo-param-urlwidth',
 					self::TRANSFORM_LIMIT,
@@ -817,7 +844,8 @@ class ApiQueryImageInfo extends ApiQueryBase {
 			],
 			'urlheight' => [
 				ParamValidator::PARAM_TYPE => 'integer',
-				ParamValidator::PARAM_DEFAULT => -1
+				ParamValidator::PARAM_DEFAULT => -1,
+				IntegerDef::PARAM_MIN => -1,
 			],
 			'metadataversion' => [
 				ParamValidator::PARAM_TYPE => 'string',

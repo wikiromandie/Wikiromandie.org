@@ -1,5 +1,6 @@
 <?php
 
+use MediaWiki\Auth\TemporaryPasswordAuthenticationRequest;
 use MediaWiki\Block\BlockUser;
 use MediaWiki\Block\CompositeBlock;
 use MediaWiki\Block\DatabaseBlock;
@@ -13,6 +14,8 @@ use MediaWiki\Request\WebRequest;
 use MediaWiki\Tests\Unit\DummyServicesTrait;
 use MediaWiki\Tests\User\TempUser\TempUserTestTrait;
 use MediaWiki\Title\Title;
+use MediaWiki\User\ActorStore;
+use MediaWiki\User\BotPassword;
 use MediaWiki\User\User;
 use MediaWiki\User\UserIdentityValue;
 use MediaWiki\Utils\MWTimestamp;
@@ -624,6 +627,20 @@ class UserTest extends MediaWikiIntegrationTestCase {
 			$this->user->equals( $otherUser ),
 			'User created by id should match user with that id'
 		);
+	}
+
+	public function testLoadByNameUsesActorStore() {
+		$testUser = $this->getTestUser()->getUser();
+		$actorStore = $this->createMock( ActorStore::class );
+		$actorStore->expects( $this->once() )
+			->method( 'getUserIdentityByName' )
+			->with( $testUser->getName(), $this->anything() )
+			->willReturn( new UserIdentityValue( $testUser->getId(), $testUser->getName() ) );
+		$this->setService( 'ActorStore', $actorStore );
+
+		$user = $this->getServiceContainer()->getUserFactory()->newFromName( $testUser->getName() );
+		$this->assertNotNull( $user );
+		$this->assertSame( $testUser->getId(), $user->getId() );
 	}
 
 	public function testActorId() {
@@ -1282,6 +1299,51 @@ class UserTest extends MediaWikiIntegrationTestCase {
 			'',
 			$user->getEmail(),
 			'After invalidation, a user email should be an empty string'
+		);
+	}
+
+	public static function provideEmailChangeKeepsBotPasswords() {
+		yield 'with a temporary password' => [ true ];
+		yield 'without a temporary password' => [ false ];
+	}
+
+	/**
+	 * @dataProvider provideEmailChangeKeepsBotPasswords
+	 */
+	public function testEmailChangeKeepsBotPasswords( bool $hasTemporaryPassword ) {
+		$this->overrideConfigValue( MainConfigNames::EnableBotPasswords, true );
+		$user = $this->getMutableTestUser()->getUser();
+		$passwordFactory = $this->getServiceContainer()->getPasswordFactory();
+		$getTemporaryPassword = fn () => $passwordFactory->newFromCiphertext(
+			$this->getDb()->newSelectQueryBuilder()
+				->select( 'user_newpassword' )
+				->from( 'user' )
+				->where( [ 'user_id' => $user->getId() ] )
+				->fetchField()
+		);
+
+		if ( $hasTemporaryPassword ) {
+			$req = TemporaryPasswordAuthenticationRequest::newRandom();
+			$req->username = $user->getName();
+			$req->mailpassword = false;
+			$this->getServiceContainer()->getAuthManager()->changeAuthenticationData( $req, isAddition: true );
+			$this->assertTrue( $getTemporaryPassword()->verify( $req->password ) );
+		}
+
+		$botPassword = BotPassword::newUnsaved( [ 'user' => $user, 'appId' => 'test', 'grants' => [ 'basic' ] ] );
+		$this->assertStatusGood( $botPassword->save( 'insert', $passwordFactory->newFromPlaintext( 'BotPassword123!' ) ) );
+
+		$user->setEmail( 'new-address@example.org' );
+		$user->saveSettings();
+
+		if ( $hasTemporaryPassword ) {
+			$this->assertFalse( $getTemporaryPassword()->verify( $req->password ),
+				'The temporary password is invalidated' );
+		}
+		$botPassword = BotPassword::newFromUser( $user, 'test', IDBAccessObject::READ_LATEST );
+		$this->assertTrue(
+			TestingAccessWrapper::newFromObject( $botPassword )->getPassword()->verify( 'BotPassword123!' ),
+			'Bot passwords still work after an e-mail change'
 		);
 	}
 

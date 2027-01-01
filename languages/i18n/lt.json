@@ -45,7 +45,8 @@
 			"Xabier Armendaritz",
 			"Zygimantus",
 			"לערי ריינהארט",
-			"아라"
+			"아라",
+			"Babellini"
 		]
 	},
 	"pagecategories": "{{PLURAL:$1|Kategorija|Kategorijos}}",
@@ -73,6 +74,7 @@
 	"mypage": "Puslapis",
 	"mytalk": "Aptarimas",
 	"mytalk-appeal": "Apeliuoti dėl šio IP blokavimo",
+	"mytalk-appeal-summary": "Jūsų IP adresas yra užblokuotas. Paspaudus „{{int:mytalk-appeal-submit}}“, bus sukurta [[mw:Special:MyLanguage/Help:Temporary_accounts|laikina paskyra]]. Tada galite redaguoti savo laikiną diskusijų puslapį, kad apskųstumėte šį blokavimą.",
 	"mytalk-appeal-submit": "Tęsti",
 	"anontalk": "Aptarimas",
 	"navigation": "Naršymas",
@@ -2061,6 +2063,7 @@
 	"trackingcategories-desc": "Įtraukimo kategorijon sąlygos",
 	"restricted-displaytitle-ignored": "Puslapiai su ignoruojamais rodomais pavadinimais",
 	"restricted-displaytitle-ignored-desc": "Puslapyje yra ignoruojamas<nowiki><code>{{DISPLAYTITLE}}</code></nowiki>, nes jis neatitinka tikrojo puslapio pavadinimo.",
+	"nonnumeric-formatnum": "Puslapiai su neskaitiniais formatnum argumentais",
 	"noindex-category-desc": "Šis puslapis nėra indeksuojamas robotų, nes jame yra specialus įrašas <code><nowiki>__NOINDEX__</nowiki></code> ir yra vardų srityje, kuri ši vėliava leidžiama.",
 	"index-category-desc": "Šis puslapis turi <code><nowiki>__INDEX__</nowiki></code> (ir yra tarp vardų, kur žymėjimas yra leidžiamas) ir todėl yra indeksuojamas robotų, kur paprastai nebūtų.",
 	"post-expand-template-inclusion-category-desc": "Puslapio dydis viršija <code>$wgMaxArticleSize</code>, kai išskleidžiami visi šablonai, todėl keletas šablonų liko neišskleista.",
@@ -3020,7 +3023,6 @@
 	"confirmemail_invalid": "Neteisingas patvirtinimo kodas. Kodo galiojimas gali būti jau pasibaigęs.",
 	"confirmemail_invalid_format": "Neteisingas patvirtinimo kodas.\nPatikrinkite el. paštą, el. pašto programa galėjo sutrumpinti patvirtinimo nuorodą.",
 	"confirmemail_needlogin": "Jums reikia $1, kad patvirtintumėte savo el. pašto adresą.",
-	"confirmemail_success": "Jūsų el. pašto adresas patvirtintas. Dabar galite prisijungti ir mėgautis projektu.",
 	"confirmemail_loggedin": "Jūsų el. pašto adresas patvirtintas.",
 	"confirmemail_subject": "{{SITENAME}} el. pašto adreso patvirtinimas",
 	"confirmemail_body": "Kažkas, tikriausiai jūs iš IP adreso $1, užregistravo\npaskyrą „$2“, susietą su šiuo el. pašto adresu projekte {{SITENAME}}.\n\nKad patvirtintumėte, kad ši paskyra tikrai priklauso jums, ir aktyvuotumėte\nel. pašto paslaugas projekte {{SITENAME}}, atverkite šią nuorodą savo naršyklėje:\n\n$3\n\nJei paskyrą registravote *ne* jūs, spustelkite šią nuoroda,\nkad atšauktumėte el. pašto adreso patvirtinimą:\n\n$5\n\nPatvirtinimo kodas baigs galioti $4.",
@@ -3867,7 +3869,6 @@
 	"passwordpolicies-policyflag-suggestchangeonlogin": "siūlyti pakeisti prisijungus",
 	"mycustomjsredirectprotected": "Neturite leidimo redaguoti JavaScript puslapio, nes jis yra nukreipimas, kuris nenukreipia į jūsų naudotojo erdvę.",
 	"deflate-invaliddeflate": "Pateiktas turinys nėra tinkamai suspaustas",
-	"unprotected-js": "Saugumo sumetimais JavaScript negali būti įkeltas iš neapsaugotų puslapių. Prašome sukurti javascript MediaWiki: vardų srityje arba kaip naudotojo polapį.",
 	"userlogout-submit": "Atsijungti",
 	"userlogout-continue": "Ar norite atsijungti?",
 	"userlogout-temp": "Jei redaguojate bendrai naudojamame įrenginyje, pvz., bibliotekos ar mokyklos kompiuteryje, galite išeiti iš šios sesijos, kad kiti asmenys negalėtų naudoti šios laikinos paskyros.",

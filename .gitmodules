@@ -182,3 +182,7 @@
 	path = extensions/Wikibase
 	url = https://gerrit.wikimedia.org/r/mediawiki/extensions/Wikibase
 	branch = REL1_45
+[submodule "extensions/PagedTiffHandler"]
+	path = extensions/PagedTiffHandler
+	url = https://gerrit.wikimedia.org/r/mediawiki/extensions/PagedTiffHandler
+	branch = REL1_45
